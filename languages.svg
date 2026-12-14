@@ -16,21 +16,21 @@
 <text x="28" y="42" class="t">Most Used Languages</text>
 <text x="772" y="42" class="s" text-anchor="end">Across 60 repositories · by code size</text>
 <clipPath id="clip"><rect x="28" y="80" width="744" height="10" rx="5"/></clipPath><g clip-path="url(#clip)">
-<rect x="28.0" y="80" width="173.1" height="10" fill="#7355dd"/>
-<rect x="200.6" y="80" width="163.5" height="10" fill="#F05138"/>
-<rect x="363.6" y="80" width="99.2" height="10" fill="#f1e05a"/>
-<rect x="462.4" y="80" width="95.1" height="10" fill="#3178c6"/>
-<rect x="557.0" y="80" width="75.2" height="10" fill="#3572A5"/>
-<rect x="631.7" y="80" width="70.6" height="10" fill="#dea584"/>
-<rect x="701.8" y="80" width="24.0" height="10" fill="#ff3e00"/>
-<rect x="725.2" y="80" width="20.5" height="10" fill="#c6538c"/>
-<rect x="745.2" y="80" width="27.3" height="10" fill="#4b5063"/>
+<rect x="28.0" y="80" width="169.2" height="10" fill="#7355dd"/>
+<rect x="196.7" y="80" width="166.6" height="10" fill="#F05138"/>
+<rect x="362.8" y="80" width="99.3" height="10" fill="#f1e05a"/>
+<rect x="461.6" y="80" width="95.2" height="10" fill="#3178c6"/>
+<rect x="556.4" y="80" width="75.3" height="10" fill="#3572A5"/>
+<rect x="631.2" y="80" width="70.7" height="10" fill="#dea584"/>
+<rect x="701.4" y="80" width="24.0" height="10" fill="#ff3e00"/>
+<rect x="724.9" y="80" width="20.5" height="10" fill="#c6538c"/>
+<rect x="744.9" y="80" width="27.6" height="10" fill="#4b5063"/>
 </g>
-<g class="f" style="animation-delay:0ms"><circle cx="33" cy="118" r="5" fill="#7355dd"/><text x="46" y="122" style="fill:#e6e6f0;font-size:13px;font-weight:600">C#</text><text x="196" y="122" class="s" text-anchor="end">23.2%</text></g>
-<g class="f" style="animation-delay:60ms"><circle cx="219" cy="118" r="5" fill="#F05138"/><text x="232" y="122" style="fill:#e6e6f0;font-size:13px;font-weight:600">Swift</text><text x="382" y="122" class="s" text-anchor="end">21.9%</text></g>
+<g class="f" style="animation-delay:0ms"><circle cx="33" cy="118" r="5" fill="#7355dd"/><text x="46" y="122" style="fill:#e6e6f0;font-size:13px;font-weight:600">C#</text><text x="196" y="122" class="s" text-anchor="end">22.7%</text></g>
+<g class="f" style="animation-delay:60ms"><circle cx="219" cy="118" r="5" fill="#F05138"/><text x="232" y="122" style="fill:#e6e6f0;font-size:13px;font-weight:600">Swift</text><text x="382" y="122" class="s" text-anchor="end">22.3%</text></g>
 <g class="f" style="animation-delay:120ms"><circle cx="405" cy="118" r="5" fill="#f1e05a"/><text x="418" y="122" style="fill:#e6e6f0;font-size:13px;font-weight:600">JavaScript</text><text x="568" y="122" class="s" text-anchor="end">13.3%</text></g>
 <g class="f" style="animation-delay:180ms"><circle cx="591" cy="118" r="5" fill="#3178c6"/><text x="604" y="122" style="fill:#e6e6f0;font-size:13px;font-weight:600">TypeScript</text><text x="754" y="122" class="s" text-anchor="end">12.7%</text></g>
-<g class="f" style="animation-delay:240ms"><circle cx="33" cy="148" r="5" fill="#3572A5"/><text x="46" y="152" style="fill:#e6e6f0;font-size:13px;font-weight:600">Python</text><text x="196" y="152" class="s" text-anchor="end">10.0%</text></g>
+<g class="f" style="animation-delay:240ms"><circle cx="33" cy="148" r="5" fill="#3572A5"/><text x="46" y="152" style="fill:#e6e6f0;font-size:13px;font-weight:600">Python</text><text x="196" y="152" class="s" text-anchor="end">10.1%</text></g>
 <g class="f" style="animation-delay:300ms"><circle cx="219" cy="148" r="5" fill="#dea584"/><text x="232" y="152" style="fill:#e6e6f0;font-size:13px;font-weight:600">Rust</text><text x="382" y="152" class="s" text-anchor="end">9.4%</text></g>
 <g class="f" style="animation-delay:360ms"><circle cx="405" cy="148" r="5" fill="#ff3e00"/><text x="418" y="152" style="fill:#e6e6f0;font-size:13px;font-weight:600">Svelte</text><text x="568" y="152" class="s" text-anchor="end">3.2%</text></g>
 <g class="f" style="animation-delay:420ms"><circle cx="591" cy="148" r="5" fill="#c6538c"/><text x="604" y="152" style="fill:#e6e6f0;font-size:13px;font-weight:600">SCSS</text><text x="754" y="152" class="s" text-anchor="end">2.7%</text></g>
