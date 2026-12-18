@@ -16,15 +16,15 @@
 <text x="28" y="42" class="t">Most Used Languages</text>
 <text x="772" y="42" class="s" text-anchor="end">Across 60 repositories · by code size</text>
 <clipPath id="clip"><rect x="28" y="80" width="744" height="10" rx="5"/></clipPath><g clip-path="url(#clip)">
-<rect x="28.0" y="80" width="191.8" height="10" fill="#F05138"/>
-<rect x="219.3" y="80" width="167.2" height="10" fill="#7355dd"/>
-<rect x="386.0" y="80" width="89.6" height="10" fill="#f1e05a"/>
-<rect x="475.0" y="80" width="85.9" height="10" fill="#3178c6"/>
-<rect x="560.4" y="80" width="67.9" height="10" fill="#3572A5"/>
-<rect x="627.9" y="80" width="63.8" height="10" fill="#dea584"/>
-<rect x="691.1" y="80" width="21.7" height="10" fill="#ff3e00"/>
+<rect x="28.0" y="80" width="191.9" height="10" fill="#F05138"/>
+<rect x="219.4" y="80" width="167.3" height="10" fill="#7355dd"/>
+<rect x="386.2" y="80" width="89.5" height="10" fill="#f1e05a"/>
+<rect x="475.2" y="80" width="85.8" height="10" fill="#3178c6"/>
+<rect x="560.5" y="80" width="67.9" height="10" fill="#3572A5"/>
+<rect x="627.9" y="80" width="63.7" height="10" fill="#dea584"/>
+<rect x="691.2" y="80" width="21.7" height="10" fill="#ff3e00"/>
 <rect x="712.3" y="80" width="18.5" height="10" fill="#c6538c"/>
-<rect x="730.3" y="80" width="42.2" height="10" fill="#4b5063"/>
+<rect x="730.4" y="80" width="42.1" height="10" fill="#4b5063"/>
 </g>
 <g class="f" style="animation-delay:0ms"><circle cx="33" cy="118" r="5" fill="#F05138"/><text x="46" y="122" style="fill:#e6e6f0;font-size:13px;font-weight:600">Swift</text><text x="196" y="122" class="s" text-anchor="end">25.7%</text></g>
 <g class="f" style="animation-delay:60ms"><circle cx="219" cy="118" r="5" fill="#7355dd"/><text x="232" y="122" style="fill:#e6e6f0;font-size:13px;font-weight:600">C#</text><text x="382" y="122" class="s" text-anchor="end">22.4%</text></g>
