@@ -16,22 +16,22 @@
 <text x="28" y="42" class="t">Most Used Languages</text>
 <text x="772" y="42" class="s" text-anchor="end">Across 61 repositories · by code size</text>
 <clipPath id="clip"><rect x="28" y="80" width="744" height="10" rx="5"/></clipPath><g clip-path="url(#clip)">
-<rect x="28.0" y="80" width="186.0" height="10" fill="#7355dd"/>
-<rect x="213.5" y="80" width="146.6" height="10" fill="#F05138"/>
-<rect x="359.6" y="80" width="116.1" height="10" fill="#A97BFF"/>
-<rect x="475.2" y="80" width="85.7" height="10" fill="#3178c6"/>
-<rect x="560.4" y="80" width="66.2" height="10" fill="#f1e05a"/>
-<rect x="626.1" y="80" width="50.0" height="10" fill="#3572A5"/>
-<rect x="675.6" y="80" width="46.9" height="10" fill="#dea584"/>
-<rect x="722.0" y="80" width="16.0" height="10" fill="#ff3e00"/>
-<rect x="737.5" y="80" width="35.0" height="10" fill="#4b5063"/>
+<rect x="28.0" y="80" width="194.1" height="10" fill="#7355dd"/>
+<rect x="221.6" y="80" width="138.9" height="10" fill="#F05138"/>
+<rect x="360.0" y="80" width="116.6" height="10" fill="#A97BFF"/>
+<rect x="476.1" y="80" width="94.1" height="10" fill="#3178c6"/>
+<rect x="569.7" y="80" width="63.9" height="10" fill="#f1e05a"/>
+<rect x="633.0" y="80" width="47.3" height="10" fill="#3572A5"/>
+<rect x="679.9" y="80" width="44.5" height="10" fill="#dea584"/>
+<rect x="723.8" y="80" width="15.2" height="10" fill="#ff3e00"/>
+<rect x="738.6" y="80" width="33.9" height="10" fill="#4b5063"/>
 </g>
-<g class="f" style="animation-delay:0ms"><circle cx="33" cy="118" r="5" fill="#7355dd"/><text x="46" y="122" style="fill:#e6e6f0;font-size:13px;font-weight:600">C#</text><text x="196" y="122" class="s" text-anchor="end">24.9%</text></g>
-<g class="f" style="animation-delay:60ms"><circle cx="219" cy="118" r="5" fill="#F05138"/><text x="232" y="122" style="fill:#e6e6f0;font-size:13px;font-weight:600">Swift</text><text x="382" y="122" class="s" text-anchor="end">19.6%</text></g>
-<g class="f" style="animation-delay:120ms"><circle cx="405" cy="118" r="5" fill="#A97BFF"/><text x="418" y="122" style="fill:#e6e6f0;font-size:13px;font-weight:600">Kotlin</text><text x="568" y="122" class="s" text-anchor="end">15.5%</text></g>
-<g class="f" style="animation-delay:180ms"><circle cx="591" cy="118" r="5" fill="#3178c6"/><text x="604" y="122" style="fill:#e6e6f0;font-size:13px;font-weight:600">TypeScript</text><text x="754" y="122" class="s" text-anchor="end">11.4%</text></g>
-<g class="f" style="animation-delay:240ms"><circle cx="33" cy="148" r="5" fill="#f1e05a"/><text x="46" y="152" style="fill:#e6e6f0;font-size:13px;font-weight:600">JavaScript</text><text x="196" y="152" class="s" text-anchor="end">8.8%</text></g>
-<g class="f" style="animation-delay:300ms"><circle cx="219" cy="148" r="5" fill="#3572A5"/><text x="232" y="152" style="fill:#e6e6f0;font-size:13px;font-weight:600">Python</text><text x="382" y="152" class="s" text-anchor="end">6.6%</text></g>
-<g class="f" style="animation-delay:360ms"><circle cx="405" cy="148" r="5" fill="#dea584"/><text x="418" y="152" style="fill:#e6e6f0;font-size:13px;font-weight:600">Rust</text><text x="568" y="152" class="s" text-anchor="end">6.2%</text></g>
-<g class="f" style="animation-delay:420ms"><circle cx="591" cy="148" r="5" fill="#ff3e00"/><text x="604" y="152" style="fill:#e6e6f0;font-size:13px;font-weight:600">Svelte</text><text x="754" y="152" class="s" text-anchor="end">2.1%</text></g>
+<g class="f" style="animation-delay:0ms"><circle cx="33" cy="118" r="5" fill="#7355dd"/><text x="46" y="122" style="fill:#e6e6f0;font-size:13px;font-weight:600">C#</text><text x="196" y="122" class="s" text-anchor="end">26.0%</text></g>
+<g class="f" style="animation-delay:60ms"><circle cx="219" cy="118" r="5" fill="#F05138"/><text x="232" y="122" style="fill:#e6e6f0;font-size:13px;font-weight:600">Swift</text><text x="382" y="122" class="s" text-anchor="end">18.6%</text></g>
+<g class="f" style="animation-delay:120ms"><circle cx="405" cy="118" r="5" fill="#A97BFF"/><text x="418" y="122" style="fill:#e6e6f0;font-size:13px;font-weight:600">Kotlin</text><text x="568" y="122" class="s" text-anchor="end">15.6%</text></g>
+<g class="f" style="animation-delay:180ms"><circle cx="591" cy="118" r="5" fill="#3178c6"/><text x="604" y="122" style="fill:#e6e6f0;font-size:13px;font-weight:600">TypeScript</text><text x="754" y="122" class="s" text-anchor="end">12.6%</text></g>
+<g class="f" style="animation-delay:240ms"><circle cx="33" cy="148" r="5" fill="#f1e05a"/><text x="46" y="152" style="fill:#e6e6f0;font-size:13px;font-weight:600">JavaScript</text><text x="196" y="152" class="s" text-anchor="end">8.5%</text></g>
+<g class="f" style="animation-delay:300ms"><circle cx="219" cy="148" r="5" fill="#3572A5"/><text x="232" y="152" style="fill:#e6e6f0;font-size:13px;font-weight:600">Python</text><text x="382" y="152" class="s" text-anchor="end">6.3%</text></g>
+<g class="f" style="animation-delay:360ms"><circle cx="405" cy="148" r="5" fill="#dea584"/><text x="418" y="152" style="fill:#e6e6f0;font-size:13px;font-weight:600">Rust</text><text x="568" y="152" class="s" text-anchor="end">5.9%</text></g>
+<g class="f" style="animation-delay:420ms"><circle cx="591" cy="148" r="5" fill="#ff3e00"/><text x="604" y="152" style="fill:#e6e6f0;font-size:13px;font-weight:600">Svelte</text><text x="754" y="152" class="s" text-anchor="end">2.0%</text></g>
 </svg>
